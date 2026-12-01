@@ -12,7 +12,7 @@ export function ProjectsSection() {
           <header className="mb-20 flex items-end justify-between border-b border-parchment/10 pb-6">
             <div>
               <span className="font-mono text-xs uppercase tracking-[0.3em] text-dusty-violet mb-2">
-                02. Case Studies
+                01. Case Studies
               </span>
               <h2 className="font-serif text-5xl md:text-6xl text-parchment tracking-tight">
                 Selected <span className="italic font-light text-gold-accent">Architecture</span>

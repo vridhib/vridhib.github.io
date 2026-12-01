@@ -10,7 +10,7 @@ export function OpenSourceSection() {
         <Reveal>
           <header className="mb-20 flex items-end justify-between border-b border-parchment/10 pb-6">
             <span className="font-mono text-xs uppercase tracking-[0.3em] text-dusty-violet mb-2">
-              03. Open Source & Community
+              02. Open Source & Community
             </span>
             <h2 className="font-serif text-5xl md:text-6xl text-parchment tracking-tight">
               Public <span className="italic font-light text-gold-accent">Contributions</span>
