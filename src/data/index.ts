@@ -75,7 +75,7 @@ for start in G:
       '95.4% Coverage'
     ],
     snippet: {
-      title: 'Listing 1.1: Protocol Invariants',
+      title: 'Listing 2.1: Protocol Invariants',
       fileName: 'AurumInvariantTests.t.sol',
       code: `// Invariant 1: The protocol must always be overcollateralized
 function invariant_protocolMustBeOvercollateralized() external view {
@@ -200,7 +200,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: 'DevOps & Infra',
-    items: ['Git', 'GitHub Actions', 'Linux (LPI)', 'Systemd Automation', 'Rate Limiting', 'CI/CD Pipelines']
+    items: ['Git', 'GitHub Actions', 'Linux (LPI)', 'Systemd Automation', 'Rate Limiting', 'CI/CD Pipelines', 'nftables']
   },
   {
     category: 'Testing & QA',
@@ -209,6 +209,14 @@ export const skillGroups: SkillGroup[] = [
 ]
 
 export const openSourceContributions: OSSContribution[] = [
+  {
+    project: 'duct',
+    type: 'Feature PR',
+    status: 'Merged',
+    title: 'HubSpot MCP Connector',
+    description: 'Read-only HubSpot preset on duct\'s MCP connector framework, and the first pre-registered preset: one shared OAuth client whose secret is held in settings and read at token time rather than stored on each connection, so rotating it does not orphan existing installs. Exposes 31 tools across contacts, deals, and pipelines under view-only consent over PKCE. No Service Key path, since HubSpot limits those to REST.',
+    link: 'https://github.com/5hirish/duct/pull/579'
+  },
   {
     project: 'PhilanthroPy',
     type: 'Feature PR',
@@ -246,7 +254,7 @@ export const openSourceContributions: OSSContribution[] = [
     type: 'PR',
     status: 'Closed',
     title: 'XSHG: Correct 2026 holidays & pandas 2.2+ deprecation fix',
-    description: 'Investigated Shanghai Stock Exchange (XSHG) 2026 holiday schedules. The initial PR was superseded by a broader maintainer fix, but the review surfaced a separate deprecased pandas 2.2+ argument in the CSV generation script, which was reported upstream.',
+    description: 'Investigated Shanghai Stock Exchange (XSHG) 2026 holiday schedules. The initial PR was superseded by a broader maintainer fix, but the review surfaced a separate deprecated pandas 2.2+ argument in the CSV generation script, which was reported upstream.',
     link: 'https://github.com/gerrymanoim/exchange_calendars/pull/582'
   }
 ];
